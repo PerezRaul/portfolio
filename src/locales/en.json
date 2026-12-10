@@ -135,16 +135,24 @@
   },
   "aboutPage": {
     "title": "About Me",
+    "me": "Hello, I am",
     "description": "I am a Full Stack Developer specialized in PHP (Laravel) and JavaScript (Vue). I have 9 years of experience in web and application development. Throughout my career, I have worked on diverse projects that have allowed me to refine my knowledge of back-end and front-end technologies, as well as collaborate closely with multidisciplinary teams.",
     "description2": "I am characterized as an organized, detail-oriented, proactive professional with a great ability for self-taught learning when necessary. I enjoy teamwork and contributing innovative and efficient solutions.",
     "description3": "I am open to new job opportunities that allow me to continue growing alongside the company and contribute with my technical experience and professional commitment.",
+    "availability": "OPEN TO WORK",
+    "socials": {
+      "linkedin": "LinkedIn",
+      "github": "GitHub",
+      "phone": "Phone",
+      "email": "Email",
+      "cv": "Download CV"
+    },
     "skills": {
       "title": "Skills",
       "teamWork": "Teamwork",
       "feedback": "Ability to receive feedback",
       "learning": "Continuous Learning",
       "autodidact": "Self-taught",
-      "fellowship": "Fellowship",
       "details": "Detail-oriented",
       "organized": "Organized",
       "proactive": "Proactive"

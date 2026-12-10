@@ -135,16 +135,24 @@
   },
   "aboutPage": {
     "title": "Sobre mi",
+    "me": "Hola, soc",
     "description": "Soc Full Stack Developer especialitzat en PHP (Laravel) i JavaScript (Vue). Tinc 9 anys d’experiència en desenvolupament web i d’aplicacions. Al llarg de la meva trajectòria he treballat en projectes diversos que m’han permès perfeccionar els meus coneixements en tecnologies back-end i front-end, així com col·laborar estretament amb equips multidisciplinaris.",
     "description2": "Em caracteritzo per ser un professional organitzat, centrat en els detalls, proactiu i amb gran capacitat d’aprenentatge autodidacta quan és necessari. Gaudeixo del treball en equip i d’aportar solucions innovadores i eficients.",
     "description3": "Estic obert a noves oportunitats laborals que em permetin continuar creixent juntament amb l’empresa i contribuir amb la meva experiència tècnica i compromís professional.",
+    "availability": "OBERT A NOVES OPORTUNITATS",
+    "socials": {
+      "linkedin": "LinkedIn",
+      "github": "GitHub",
+      "phone": "Telèfon",
+      "email": "Correu electrònic",
+      "cv": "Descàrrega CV"
+    },
     "skills": {
       "title": "Habilitats",
       "teamWork": "Treball en equip",
       "feedback": "Capacitat de rebre feedback",
       "learning": "Aprenentatge continu",
       "autodidact": "Autodidacta",
-      "fellowship": "Companyonia",
       "details": "Centrat en els detalls",
       "organized": "Organitzat",
       "proactive": "Proactiu"
