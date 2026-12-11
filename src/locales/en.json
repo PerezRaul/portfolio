@@ -21,6 +21,7 @@
   "educationPage": {
     "academicTitles": {
       "title": "Education",
+      "sectionTitle": "Academic background",
       "asix": {
         "title": "Higher Technician Degree in Networked Computer Systems Administration",
         "school": "Centre d'Estudis Joan XXIII",
@@ -50,6 +51,19 @@
       "english": {
         "title": "English",
         "level": "Intermediate"
+      }
+    },
+    "additionalTraining": {
+      "title": "Formaciones",
+      "iaDevelopment": {
+        "title": "Introductory Course on Artificial Intelligence Development",
+        "school": "BIG school",
+        "years": "2025"
+      },
+      "iaFlows": {
+        "title": "Introductory Course on Work Flows with Artificial Intelligence",
+        "school": "BIG school",
+        "years": "2025"
       }
     }
   },

@@ -21,6 +21,7 @@
   "educationPage": {
     "academicTitles": {
       "title": "Educación",
+      "sectionTitle": "Formación académica",
       "asix": {
         "title": "Título de Técnico Superior en Administración de Sistemas Informáticos en Red",
         "school": "Centre d'Estudis Joan XXIII",
@@ -50,6 +51,19 @@
       "english": {
         "title": "Inglés",
         "level": "Intermedio"
+      }
+    },
+    "additionalTraining": {
+      "title": "Formaciones",
+      "iaDevelopment": {
+        "title": "Curso de Iniciación al Desarrollo con Inteligencia Artificial",
+        "school": "BIG school",
+        "years": "2025"
+      },
+      "iaFlows": {
+        "title": "Curso de Iniciación a los flujos de trabajo con Inteligencia Artificial",
+        "school": "BIG school",
+        "years": "2025"
       }
     }
   },

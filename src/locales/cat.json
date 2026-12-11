@@ -21,6 +21,7 @@
   "educationPage": {
     "academicTitles": {
       "title": "Educació",
+      "sectionTitle": "Formació acadèmica",
       "asix": {
         "title": "Títol de Tècnic Superior en Administració de Sistemes Informàtics en Xarxa",
         "school": "Centre d'Estudis Joan XXIII",
@@ -50,6 +51,19 @@
       "english": {
         "title": "Anglès",
         "level": "Intermedi"
+      }
+    },
+    "additionalTraining": {
+      "title": "Formaciones",
+      "iaDevelopment": {
+        "title": "Curs d'Iniciació al Desenvolupament amb Intel·ligència Artificial",
+        "school": "BIG school",
+        "years": "2025"
+      },
+      "iaFlows": {
+        "title": "Curs d'Iniciació als fluxos de treball amb Intel·ligència Artificial",
+        "school": "BIG school",
+        "years": "2025"
       }
     }
   },
@@ -145,7 +159,7 @@
       "github": "GitHub",
       "phone": "Telèfon",
       "email": "Correu electrònic",
-      "cv": "Descàrrega CV"
+      "cv": "Descarregar CV"
     },
     "skills": {
       "title": "Habilitats",
