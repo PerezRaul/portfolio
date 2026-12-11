@@ -1,49 +1,40 @@
 <template>
-  <section id="experience" class="py-4">
-    <div class="container">
-      <h2 class="text-primary text-center mb-4">{{ $t("experiencePage.title") }}</h2>
-      <div
+  <section id="experience" class="experience-page">
+    <header class="page-heading">
+      <p class="terminal-label"><span class="terminal-dot"></span> ~/career/work.log</p>
+      <h1>{{ $t("experiencePage.title") }}</h1>
+    </header>
+
+    <div class="timeline">
+      <article
         v-for="(experience, index) in experiences"
         :key="index"
-        class="experience-card card shadow-sm mb-4"
+        class="experience-entry"
+        :style="{ '--delay': `${index * 65}ms` }"
       >
-        <div class="row g-3 align-items-start">
-          <div class="col-12 col-md-8">
-            <div class="d-flex align-items-center mb-3">
-              <img
-                :src="experience.logo"
-                :alt="$t(experience.company)"
-                :title="$t(experience.company)"
-                class="company-logo me-3"
-              />
+        <div class="timeline-marker"><span>{{ String(index + 1).padStart(2, '0') }}</span></div>
+        <div class="entry-panel">
+          <div class="entry-main">
+            <header class="entry-heading">
+              <img :src="experience.logo" :alt="$t(experience.company)" :title="$t(experience.company)" />
               <div>
-                <h5 class="fw-bold text-primary mb-1">
-                  {{ $t(experience.role) }}
-                </h5>
-                <h6 class="text-muted mb-0">{{ $t(experience.company) }}</h6>
+                <h2>{{ $t(experience.role) }}</h2>
+                <p>{{ $t(experience.company) }}</p>
               </div>
-            </div>
-            <span class="badge bg-primary mb-3">{{ $t(experience.years) }}</span>
-            <p class="mb-3">{{ $t(experience.description) }}</p>
+              <time>{{ $t(experience.years) }}</time>
+            </header>
+            <p class="entry-description">{{ $t(experience.description) }}</p>
           </div>
-
-          <div class="col-12 col-md-4 d-flex flex-column align-items-md-end">
-            <h6 class="fw-bold text-primary mb-2">
-              {{ $t("experiencePage.technologies.title") }}
-            </h6>
-            <div class="d-flex flex-wrap gap-2 justify-content-md-end">
-              <img
-                v-for="(technology, index) in experience.technologies"
-                :key="index"
-                :src="technology.logo"
-                :alt="$t(technology.name)"
-                :title="$t(technology.name)"
-                class="tech-logo"
-              />
+          <aside class="entry-stack">
+            <h3><span>&lt;/&gt;</span> {{ $t("experiencePage.technologies.title") }}</h3>
+            <div class="tech-list">
+              <span v-for="(technology, techIndex) in experience.technologies" :key="techIndex" :title="$t(technology.name)">
+                <img :src="technology.logo" :alt="$t(technology.name)" />
+              </span>
             </div>
-          </div>
+          </aside>
         </div>
-      </div>
+      </article>
     </div>
   </section>
 </template>
@@ -489,50 +480,178 @@ const experiences = [
 </script>
 
 <style scoped>
-.experience-card {
-  padding: 1.5rem;
-  border-left: 6px solid var(--bs-primary);
-  border-radius: 6px;
+.experience-page { display: grid; gap: 2rem; padding-bottom: 3rem; }
+
+.page-heading {
+  position: relative;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.15rem 0 1rem;
+  border-bottom: 1px solid var(--ide-line);
 }
 
-.company-logo {
-  width: 56px;
-  height: 56px;
+.terminal-label {
+  position: absolute;
+  top: -0.75rem;
+  left: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0;
+  color: var(--ide-cyan);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.7rem;
+}
+
+.terminal-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--ide-cyan); box-shadow: 0 0 10px var(--ide-cyan); }
+
+.page-heading h1 {
+  margin: 0;
+  color: var(--ide-text);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  line-height: 1;
+}
+
+.timeline { position: relative; display: grid; gap: 1rem; }
+
+.timeline::before {
+  position: absolute;
+  top: 1.25rem;
+  bottom: 1.25rem;
+  left: 22px;
+  width: 1px;
+  background: linear-gradient(var(--ide-violet), rgba(170, 150, 245, 0.08));
+  content: "";
+}
+
+.experience-entry {
+  position: relative;
+  display: grid;
+  grid-template-columns: 46px minmax(0, 1fr);
+  gap: 0.8rem;
+  animation: entry-enter 0.48s ease both;
+  animation-delay: var(--delay);
+}
+
+.timeline-marker {
+  position: relative;
+  z-index: 1;
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  color: var(--ide-cyan);
+  background: var(--ide-bg);
+  border: 1px solid rgba(114, 223, 210, 0.45);
+  border-radius: 50%;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.66rem;
+  box-shadow: 0 0 18px rgba(114, 223, 210, 0.08);
+}
+
+.entry-panel {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(180px, 0.32fr);
+  background: rgba(25, 31, 46, 0.84);
+  border: 1px solid var(--ide-line);
+  border-radius: 9px;
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.entry-panel:hover {
+  transform: translateY(-2px);
+  border-color: rgba(170, 150, 245, 0.42);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.18);
+}
+
+.entry-main { min-width: 0; padding: 1.2rem 1.3rem; }
+
+.entry-heading {
+  display: grid;
+  grid-template-columns: 46px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.entry-heading img {
+  width: 46px;
+  height: 46px;
   object-fit: contain;
-  border-radius: 8px;
-  background: #fff;
-  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.06);
-  padding: 4px;
+  padding: 5px;
+  background: #f7f8fb;
+  border-radius: 7px;
 }
 
-.tech-logo {
-  width: 44px;
-  height: 44px;
-  object-fit: contain;
-  padding: 6px;
-  border-radius: 6px;
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
-  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.06);
-  background: #fff;
+.entry-heading h2 { margin: 0 0 0.25rem; color: var(--ide-text); font-size: clamp(0.95rem, 1.7vw, 1.12rem); }
+.entry-heading p { margin: 0; color: var(--ide-violet); font-size: 0.82rem; }
+
+.entry-heading time {
+  padding: 0.4rem 0.55rem;
+  color: var(--ide-cyan);
+  background: rgba(114, 223, 210, 0.07);
+  border: 1px solid rgba(114, 223, 210, 0.14);
+  border-radius: 4px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.65rem;
+  text-align: center;
 }
 
-.tech-logo:hover {
-  transform: translateY(-4px) scale(1.06);
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+.entry-description { margin: 1rem 0 0; color: var(--ide-muted); font-size: 0.86rem; line-height: 1.65; }
+
+.entry-stack {
+  padding: 1.2rem;
+  border-left: 1px solid var(--ide-line);
 }
 
-@media (max-width: 767.98px) {
-  .col-md-4,
-  .col-md-8 {
-    text-align: left;
-  }
+.entry-stack h3 {
+  margin: 0 0 0.75rem;
+  color: var(--ide-muted);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.68rem;
+  font-weight: 500;
+  text-transform: uppercase;
+}
 
-  .experience-card {
-    padding: 1rem;
-  }
+.entry-stack h3 span { margin-right: 0.4rem; color: var(--ide-cyan); }
+.tech-list { display: flex; flex-wrap: wrap; gap: 0.4rem; }
 
-  .company-logo {
-    margin-bottom: 0.5rem;
-  }
+.tech-list span {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--ide-line);
+  border-radius: 5px;
+  transition: transform 0.18s ease, border-color 0.18s ease;
+}
+
+.tech-list span:hover { transform: translateY(-3px); border-color: var(--ide-cyan); }
+.tech-list img { width: 22px; height: 22px; object-fit: contain; }
+
+@keyframes entry-enter {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 760px) {
+  .entry-panel { grid-template-columns: 1fr; }
+  .entry-stack { padding: 0 1.2rem 1rem; border-left: 0; }
+  .entry-heading { grid-template-columns: 42px minmax(0, 1fr); }
+  .entry-heading img { width: 42px; height: 42px; }
+  .entry-heading time { grid-column: 2; justify-self: start; }
+}
+
+@media (max-width: 500px) {
+  .page-heading { align-items: start; flex-direction: column; padding-top: 1.25rem; }
+  .experience-entry { grid-template-columns: 36px minmax(0, 1fr); gap: 0.55rem; }
+  .timeline::before { left: 17px; }
+  .timeline-marker { width: 36px; height: 36px; font-size: 0.58rem; }
+  .entry-main { padding: 1rem; }
+  .entry-heading { gap: 0.65rem; }
 }
 </style>

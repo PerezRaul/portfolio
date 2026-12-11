@@ -1,80 +1,101 @@
 <template>
-  <font-awesome-icon icon="bars" v-if="!isMenuOpen" @click="toggleMenu" class="bars-menu" />
-  <font-awesome-icon icon="times" v-if="isMenuOpen" @click="toggleMenu" class="times-menu" />
-  
-  <nav class="sidebar-fixed" :class="{ 'is-open': isMenuOpen }">
-    <div class="text-center mb-3">
-      <img 
-        :src="userImage" 
-        alt="Foto de perfil" 
-        class="rounded-circle mb-3"
-        style="width: 180px; height: 180px; object-fit: cover;" 
-      />
-      <h4 class="fw-bold mb-1">Raúl Pérez Portolés</h4>
-      <p class="text-secondary mb-1 fs-6">Full Stack PHP Developer</p>
-      <div class="d-flex justify-content-center gap-3">
-        <a href="https://github.com/PerezRaul" target="_blank" rel="noopener noreferrer" class="text-secondary fs-5">
-          <font-awesome-icon :icon="['fab', 'github']" />
-        </a>
-        <a href="https://linkedin.com/in/raúl-pérez-portolés-0612b1129" target="_blank" rel="noopener noreferrer" class="text-secondary fs-5">
-          <font-awesome-icon :icon="['fab', 'linkedin']" />
-        </a>
-        <a href="tel:+34633053118" class="text-secondary fs-5">
-          <font-awesome-icon icon="phone" />
-        </a>
-        <a href="mailto:raul.perez.portoles@gmail.com" class="text-secondary fs-5">
-          <font-awesome-icon icon="envelope" />
-        </a>
-        <a :href="cvFile" download class="text-secondary fs-5">
-          <font-awesome-icon icon="file-pdf" />
-        </a>
-      </div>
-    </div>
-    <ul class="nav nav-pills flex-column mb-4">
-      <li v-for="menu in menus" :key="menu.path" class="nav-item">
-        <router-link 
-          :to="menu.path" 
-          class="nav-link" 
-          :class="{ active: $route.path === menu.path }"
-          @click="closeMenu"
-        >
-          {{ $t(menu.name) }}
-        </router-link>
-      </li>
-    </ul>
+  <header class="topbar">
+    <router-link to="/" class="brand" aria-label="Portfolio home" @click="closeMenu">
+      <span class="brand-mark">RP</span>
+      <span class="brand-name">Raúl Pérez Portolés<span class="brand-cursor">_</span></span>
+    </router-link>
 
-    <div class="d-flex gap-2 justify-content-center">
-      <img 
-        v-for="language in languages" 
-        :key="$t(language.code)" 
-        :src="language.logo" 
-        :alt="$t(language.label)"
-        :title="$t(language.label)" 
-        class="flag-img" 
-        :class="{ active: currentLocale === $t(language.code) }"
-        @click="handleLanguageClick($t(language.code))" 
-      />
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <router-link
+        v-for="(menu, index) in menus"
+        :key="menu.path"
+        :to="menu.path"
+        class="nav-link"
+        :class="{ active: $route.path === menu.path }"
+      >
+        <span class="nav-index">0{{ index + 1 }}</span>
+        {{ $t(menu.name) }}
+      </router-link>
+    </nav>
+
+    <div class="desktop-languages" aria-label="Language">
+      <button
+        v-for="language in languages"
+        :key="$t(language.code)"
+        type="button"
+        :class="{ active: locale === $t(language.code) }"
+        :title="$t(language.label)"
+        :aria-label="$t(language.label)"
+        @click="setLanguage($t(language.code))"
+      >
+        <img :src="language.logo" :alt="$t(language.label)" />
+      </button>
     </div>
-  </nav>
+
+    <button
+      type="button"
+      class="menu-toggle"
+      :aria-expanded="isMenuOpen"
+      aria-label="Toggle navigation"
+      @click="toggleMenu"
+    >
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <button
+    v-if="isMenuOpen"
+    type="button"
+    class="menu-backdrop"
+    aria-label="Close navigation"
+    @click="closeMenu"
+  ></button>
+
+  <aside class="mobile-menu" :class="{ open: isMenuOpen }" aria-label="Mobile menu">
+    <div class="mobile-menu-heading">
+      <span>~/navigation</span>
+      <button type="button" aria-label="Close navigation" @click="closeMenu">
+        <font-awesome-icon icon="times" />
+      </button>
+    </div>
+    <nav aria-label="Mobile navigation">
+      <router-link
+        v-for="(menu, index) in menus"
+        :key="menu.path"
+        :to="menu.path"
+        :class="{ active: $route.path === menu.path }"
+        @click="closeMenu"
+      >
+        <span>0{{ index + 1 }}</span>
+        {{ $t(menu.name) }}
+      </router-link>
+    </nav>
+    <div class="mobile-languages" aria-label="Language">
+      <button
+        v-for="language in languages"
+        :key="$t(language.code)"
+        type="button"
+        :class="{ active: locale === $t(language.code) }"
+        :title="$t(language.label)"
+        :aria-label="$t(language.label)"
+        @click="setLanguage($t(language.code))"
+      >
+        <img :src="language.logo" :alt="$t(language.label)" />
+      </button>
+    </div>
+    <p class="mobile-menu-foot">PORTFOLIO / 2026</p>
+  </aside>
 </template>
 
 <script setup>
 import { useI18n } from 'vue-i18n'
 import { ref } from 'vue'
-import userImage from '@/assets/images/profile/raul.jpg'
 import logoES from '@/assets/images/languages/es.png'
 import logoCAT from '@/assets/images/languages/cat.png'
 import logoEN from '@/assets/images/languages/en.png'
-import cvFile from '@/assets/documents/cv.pdf'
 
 const { locale } = useI18n()
-const currentLocale = locale
-
-const setLanguage = (code) => {
-  locale.value = code
-  currentLocale.value = code
-}
-
 const isMenuOpen = ref(false)
 
 const toggleMenu = () => {
@@ -85,9 +106,8 @@ const closeMenu = () => {
   isMenuOpen.value = false
 }
 
-const handleLanguageClick = (code) => {
-  setLanguage(code)
-  closeMenu()
+const setLanguage = (code) => {
+  locale.value = code
 }
 
 const menus = [
@@ -125,75 +145,269 @@ const languages = [
 </script>
 
 <style scoped>
-.sidebar-fixed {
-  position: fixed;
+.topbar {
+  position: sticky;
   top: 0;
-  left: 0;
-  height: 100vh;
-  height: 100dvh;
-  width: 280px;
-  padding-top: env(safe-area-inset-top);
-  padding-bottom: env(safe-area-inset-bottom);
-  box-sizing: border-box;
-  z-index: 1100;
-  background: rgba(198, 219, 255, 1);
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
+  z-index: 20;
+  height: 74px;
+  display: grid;
+  grid-template-columns: minmax(200px, 1fr) auto minmax(120px, 1fr);
   align-items: center;
-  text-align: center;
-  transform: translateX(-100%);
-  transition: transform 0.3s ease-in-out;
+  gap: clamp(1rem, 3vw, 3rem);
+  padding: 0 clamp(1rem, 4vw, 3.75rem);
+  background: rgba(17, 21, 34, 0.9);
+  border-bottom: 1px solid var(--ide-line);
+  backdrop-filter: blur(18px);
 }
 
-.sidebar-fixed.is-open {
-  transform: translateX(0);
+.brand {
+  min-width: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--ide-text);
+  text-decoration: none;
 }
 
-.bars-menu, .times-menu {
-  position: fixed;
-  top: calc(15px + env(safe-area-inset-top));
-  left: 15px;
-  z-index: 1200;
-  background: rgba(173, 181, 189, 0.8);
-  border: none;
-  border-radius: 5px;
+.brand-mark {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  color: var(--ide-bg);
+  background: var(--ide-violet);
+  border-radius: 9px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.8rem;
+  font-weight: 800;
+  box-shadow: 0 0 22px rgba(170, 150, 245, 0.2);
+}
+
+.brand-name {
+  overflow: hidden;
+  color: var(--ide-text);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.86rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.brand-cursor {
+  color: var(--ide-cyan);
+  animation: cursor-blink 1s steps(2, start) infinite;
+}
+
+@keyframes cursor-blink {
+  to { visibility: hidden; }
+}
+
+.desktop-nav {
+  height: 100%;
   display: flex;
-  flex-direction: column;
-  justify-content: space-around;
-  padding: 8px;
-  cursor: pointer;
+  align-items: stretch;
+  gap: 0.2rem;
 }
 
-.flag-img {
-  width: 40px;
-  height: 40px;
+.nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0 1rem;
+  color: var(--ide-muted);
+  text-decoration: none;
+  font-size: 0.84rem;
+  transition: color 0.18s ease, background 0.18s ease;
+}
+
+.nav-index {
+  color: var(--ide-violet);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.68rem;
+}
+
+.nav-link::after {
+  position: absolute;
+  right: 1rem;
+  bottom: 0;
+  left: 1rem;
+  height: 2px;
+  background: var(--ide-cyan);
+  content: "";
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--ide-text);
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.nav-link.active::after {
+  transform: scaleX(1);
+}
+
+.desktop-languages,
+.mobile-languages {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.45rem;
+}
+
+.desktop-languages button,
+.mobile-languages button {
+  width: 32px;
+  height: 32px;
+  padding: 3px;
+  overflow: hidden;
+  border: 1px solid transparent;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+  transition: border-color 0.18s ease, transform 0.18s ease;
+}
+
+.desktop-languages button img,
+.mobile-languages button img {
+  width: 100%;
+  height: 100%;
+  display: block;
   border-radius: 50%;
   object-fit: cover;
-  cursor: pointer;
-  transition: all 0.2s ease-in-out;
-  border: 2px solid transparent;
 }
 
-.flag-img.active {
-  border-color: #0d6efd;
-  box-shadow: 0 0 8px rgba(13,110,253,0.4);
-  transform: scale(1.1);
+.desktop-languages button.active,
+.mobile-languages button.active {
+  border-color: var(--ide-violet);
+  transform: translateY(-2px);
 }
 
-.flag-img:hover {
-  border-color: #0d6efd;
-  box-shadow: 0 0 6px rgba(13,110,253,0.3);
+.menu-toggle,
+.mobile-menu,
+.menu-backdrop {
+  display: none;
 }
 
-@media (min-width: 992px) {
-  .sidebar-fixed {
-    background: rgba(13, 110, 253, 0.25);
+@media (max-width: 800px) {
+  .topbar {
+    height: 66px;
+    grid-template-columns: 1fr auto;
+    padding-inline: 1rem;
+  }
+
+  .desktop-nav,
+  .desktop-languages {
+    display: none;
+  }
+
+  .menu-toggle {
+    width: 42px;
+    height: 42px;
+    display: grid;
+    align-content: center;
+    justify-items: center;
+    gap: 6px;
+    border: 1px solid rgba(170, 150, 245, 0.45);
+    border-radius: 8px;
+    background: var(--ide-surface);
+    cursor: pointer;
+  }
+
+  .menu-toggle span {
+    width: 17px;
+    height: 2px;
+    background: var(--ide-text);
+  }
+
+  .mobile-menu {
+    position: fixed;
+    inset: 0 0 0 auto;
+    z-index: 40;
+    width: min(84vw, 350px);
+    height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    padding: 1.25rem;
+    color: var(--ide-text);
+    background: #151a28;
+    border-left: 1px solid var(--ide-line);
+    box-shadow: -30px 0 80px rgba(0, 0, 0, 0.35);
+    transform: translateX(105%);
+    transition: transform 0.28s cubic-bezier(.2,.7,.25,1);
+  }
+
+  .mobile-menu.open {
     transform: translateX(0);
   }
 
-  .bars-menu, .times-menu {
-    display: none;
+  .mobile-menu-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 1.1rem;
+    color: var(--ide-cyan);
+    border-bottom: 1px solid var(--ide-line);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.77rem;
+  }
+
+  .mobile-menu-heading button {
+    width: 38px;
+    height: 38px;
+    color: var(--ide-text);
+    border: 1px solid var(--ide-line);
+    border-radius: 7px;
+    background: transparent;
+  }
+
+  .mobile-menu nav {
+    display: grid;
+    margin: auto 0;
+  }
+
+  .mobile-menu nav a {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 1.1rem 0.25rem;
+    color: var(--ide-text);
+    border-bottom: 1px solid var(--ide-line);
+    text-decoration: none;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+
+  .mobile-menu nav a span {
+    color: var(--ide-violet);
+    font-size: 0.72rem;
+  }
+
+  .mobile-menu nav a.active {
+    color: var(--ide-cyan);
+  }
+
+  .mobile-languages {
+    justify-content: flex-start;
+    padding-top: 1.1rem;
+  }
+
+  .mobile-menu-foot {
+    margin: 1.25rem 0 0;
+    color: #78829c;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.65rem;
+  }
+
+  .menu-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 30;
+    display: block;
+    border: 0;
+    background: rgba(4, 6, 12, 0.62);
+    backdrop-filter: blur(3px);
   }
 }
 </style>
