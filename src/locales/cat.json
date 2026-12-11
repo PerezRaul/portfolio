@@ -102,49 +102,49 @@
       "role": "Full Stack Developer - PHP",
       "company": "RNA Ibérica",
       "years": "Octubre 2022 - Setembre 2025",
-      "description": "Desenvolupament d'aplicacions web. Back End utilitzat: PHP, Laravel. Front End utilitzat: Bootstrap, JavaScript, Vue 3. Bases de dades amb MySQL. Control de versions amb Git. Metodologia SCRUM a través de ClickUp."
+      "description": "Migració i modernització de l'aplicació interna de gestió per a una asseguradora portuguesa, evolucionant un sistema legacy en PHP antic cap a un stack actual amb millores i noves funcionalitats en coordinació directa amb el CTO i directius a Portugal. Participació integral des de l'anàlisi funcional, disseny de bases de dades MySQL i creació de mockups d'interfície fins a la planificació i estimació de temps en ClickUp baix SCRUM. Proves en branques mitjançant enllaços amb PHP Deployer, integració contínua amb pipelines de Bitbucket i desplegament en Amazon EC2. Stack tècnic amb PHP, Laravel, Vue 3, JavaScript, Bootstrap i Git."
     },
     "hoyvoy": {
       "role": "Full Stack Developer - PHP",
       "company": "Hoy - Voy",
       "years": "Agost 2018 - Juliol 2022",
-      "description": "Desenvolupament d'aplicacions web. Back End utilitzat: PHP, Laravel. Front End utilitzat: Bootstrap, jQuery, JavaScript, VueJS. Bases de dades amb MySQL. Control de versions amb Git – Sourcetree, Tower. Metodologia Kanban a través de TeamWork. En contacte continu amb els diferents departaments interns."
+      "description": "Desenvolupament i evolució d'aplicacions web tant orientades a alumnes com de gestió interna per als diferents departaments de la xarxa d'autoescoles Hoy-Voy. Presa de requisits i coordinació directa amb àrees de negoci, anàlisi funcional i disseny de diagrames i models de bases de dades en MySQL. En l'últim any, participació en la reenginyeria i modernització completa de l'ecosistema d'aplicacions, desacoblant frontend i backend i implementant Arquitectura Hexagonal, DDD, CQRS i microserveis. Stack tècnic amb PHP, Laravel, Vue.js, JavaScript, jQuery i Bootstrap, control de versions amb Git i flux Kanban en TeamWork."
     },
     "bbva": {
       "role": "Front End Developer",
       "company": "BBVA IT Espanya",
       "years": "Abril 2018 - Agost 2018",
-      "description": "Desenvolupament del Front End de les aplicacions. Front End utilitzat: JavaScript i jQuery. Metodologia Kanban a través de JIRA. Control de versions amb Git – Sourcetree. Desplegament del codi a través de Dimensions i Jenkins."
+      "description": "Desenvolupament i adaptació frontend d'aplicacions web corporatives per a garantir la seva compatibilitat cross-browser en diferents navegadors, en coordinació contínua amb l'equip de Madrid. Desenvolupament en JavaScript i jQuery, control de versions amb Git, gestió de tasques sota metodologia Kanban en JIRA i desplegament de codi mitjançant Jenkins i Dimensions."
     },
     "mitsubishi": {
       "role": "Full Stack Developer - PHP & Software QA",
       "company": "Mitsubishi Electric Espanya",
       "years": "Octubre 2017 - Abril 2018",
-      "description": "Desenvolupament d'aplicacions web, QA d'aplicacions web i d'escriptori. Back End utilitzat: PHP. Front End utilitzat: HTML, CSS i jQuery. Bases de dades amb MySQL. Informes amb Redmine. Metodologia Kanban amb Redmine i Team Foundation Server."
+      "description": "Desenvolupament d'aplicacions web per a l'àrea fotogràfica i assegurament de qualitat (QA) en aplicacions web i d'escriptori —incloent programari externalitzat— amb reporti d'incidències en Redmine i coordinació amb departaments al Japó. Backend en PHP amb bases de dades MySQL, frontend amb HTML, CSS i jQuery, i gestió de flux de treball sota metodologia Kanban amb Redmine i Team Foundation Server."
     },
     "csm": {
       "role": "Administrador de Sistemes",
       "company": "CS&M",
       "years": "Set. 2016 - Abril 2017",
-      "description": "Helpdesk, resolució d'errors administratius i tècnics. Instal·lació de sistemes operatius, formatat, reparació, ampliació i muntatge d'equips informàtics."
+      "description": "Administració de sistemes, suport helpdesk i manteniment d'infraestructura IT per al sector farmacèutic. Gestió, neteja i configuració de servidors i equips de farmàcia, desplegament i instal·lació de xarxes locals, muntatge i ampliació de maquinari, instal·lació de sistemes operatius i resolució d'incidències tècniques i administratives."
     },
     "globalHoldings": {
       "role": "Full Stack Developer & Software QA",
       "company": "Global Holdings",
       "years": "Juliol 2016 - Set. 2016",
-      "description": "Desenvolupament d'aplicacions web i QA manual. Back End utilitzat: PHP. Front End utilitzat: HTML, CSS, JavaScript i jQuery. Bases de dades amb MySQL."
+      "description": "Desenvolupament d'aplicacions web i realització de proves QA manual per a una empresa del sector de riscos laborals en entorns petroliers, participant en l'anàlisi de projectes i la comunicació amb diferents departaments. Backend en PHP amb bases de dades MySQL, i frontend amb HTML, CSS, JavaScript i jQuery."
     },
     "jesuitesEducacio": {
       "role": "Full Stack Developer - PHP",
       "company": "Jesuïtes Educació",
       "years": "Juny 2015 - Juliol 2016",
-      "description": "Desenvolupament d'aplicacions web. Back End utilitzat: PHP. Front End utilitzat: HTML, CSS, JavaScript, jQuery, AJAX, JSON i Bootstrap. Bases de dades amb MySQL."
+      "description": "Desenvolupament i manteniment d'aplicacions web full stack per a una xarxa de centres educatius, participant en l'anàlisi de requisits i la coordinació amb diferents departaments per a definir i lliurar projectes. Backend en PHP amb bases de dades MySQL, i frontend amb HTML, CSS, JavaScript, jQuery, AJAX, JSON i Bootstrap."
     },
     "informaticaBellvitge": {
       "role": "Tècnic de Sistemes",
       "company": "Informàtica Bellvitge",
       "years": "Setembre 2012 - Abril 2013",
-      "description": "Instal·lació de sistemes operatius, formatat, reparació, ampliació i muntatge d'equips informàtics. Substitució de maquinari i resolució d'errors administratius i tècnics."
+      "description": "Suport tècnic, manteniment i administració d'equips i servidors per a clients particulars, pimes i centres educatius. Muntatge, ampliació, neteja i substitució de maquinari, instal·lació i configuració de sistemes operatius. Diagnòstic i resolució d'incidències tècniques i de programari. Participació en instal·lació de xarxes locals (LAN) en empreses i centres educatius. Venda, assessorament de components i creació/manteniment de pàgines web."
     }
   },
   "aboutPage": {

@@ -102,49 +102,49 @@
       "role": "Full Stack Developer - PHP",
       "company": "RNA Ibérica",
       "years": "October 2022 - September 2025",
-      "description": "Development of web applications. Back End used: PHP, Laravel. Front End used: Bootstrap, JavaScript, Vue 3. Databases with MySQL. Version control with Git. SCRUM methodology through ClickUp."
+      "description": "Migration and modernization of an internal management application for a Portuguese insurance company, evolving a legacy system—originally built in an older version of PHP—into a modern stack with enhancements and new features, working in direct coordination with the CTO and executives in Portugal. Full-cycle involvement, ranging from functional analysis, MySQL database design, and UI mockup creation to project planning and time estimation using ClickUp within a Scrum framework. Processes included branch-based testing via PHP Deployer, continuous integration through Bitbucket Pipelines, and deployment on Amazon EC2. The technical stack consisted of PHP, Laravel, Vue 3, JavaScript, Bootstrap, and Git."
     },
     "hoyvoy": {
       "role": "Full Stack Developer - PHP",
       "company": "Hoy - Voy",
       "years": "August 2018 - July 2022",
-      "description": "Development of web applications. Back End used: PHP, Laravel. Front End used: Bootstrap, jQuery, JavaScript, VueJS. Databases with MySQL. Version control with Git – Sourcetree, Tower. Kanban methodology through TeamWork. Constant contact with different internal departments."
+      "description": "Development and evolution of web applications—ranging from student-facing platforms to internal management tools—for various departments within the Hoy-Voy driving school network. Responsibilities included requirements gathering and direct coordination with business units, functional analysis, and the design of database diagrams and models in MySQL. In the final year, I participated in the full reengineering and modernization of the application ecosystem, decoupling the frontend and backend while implementing Hexagonal Architecture, Domain-Driven Design (DDD), CQRS, and microservices. The technical stack included PHP, Laravel, Vue.js, JavaScript, jQuery, and Bootstrap. Version control was managed via Git, and workflows were organized using the Kanban methodology in TeamWork."
     },
     "bbva": {
       "role": "Front End Developer",
       "company": "BBVA IT España",
       "years": "April 2018 - August 2018",
-      "description": "Development of the Front End of applications. Front End used: JavaScript and jQuery. Kanban methodology through JIRA. Version control with Git – Sourcetree. Code deployment through Dimensions and Jenkins."
+      "description": "Frontend development and adaptation of corporate web applications to ensure cross-browser compatibility, in continuous coordination with the team in Madrid. Development using JavaScript and jQuery, version control with Git, task management via the Kanban methodology in JIRA, and code deployment using Jenkins and Dimensions."
     },
     "mitsubishi": {
       "role": "Full Stack Developer - PHP & Software QA",
       "company": "Mitsubishi Electric España",
       "years": "October 2017 - April 2018",
-      "description": "Development of web applications, QA for web and desktop applications. Back End used: PHP. Front End used: HTML, CSS and jQuery. Databases with MySQL. Reporting with Redmine. Kanban methodology with Redmine and Team Foundation Server."
+      "description": "Development of web applications for the photography division, along with quality assurance (QA) for web and desktop applications—including outsourced software—with issue reporting via Redmine and cross-border coordination with departments in Japan. Backend development in PHP with MySQL databases, frontend development using HTML, CSS, and jQuery, and workflow management under a Kanban methodology using Redmine and Team Foundation Server."
     },
     "csm": {
       "role": "Systems Administrator",
       "company": "CS&M",
       "years": "Sept. 2016 - April 2017",
-      "description": "Helpdesk, resolution of administrative and technical issues. Installation of operating systems, formatting, repair, upgrading and assembly of computer equipment."
+      "description": "Systems administration, helpdesk support, and IT infrastructure maintenance for the pharmaceutical sector. Management, cleaning, and configuration of servers and pharmacy equipment, deployment and installation of local networks, hardware assembly and expansion, installation of operating systems, and resolution of technical and administrative issues."
     },
     "globalHoldings": {
       "role": "Full Stack Developer & Software QA",
       "company": "Global Holdings",
       "years": "July 2016 - Sept. 2016",
-      "description": "Development of web applications and manual QA. Back End used: PHP. Front End used: HTML, CSS, JavaScript and jQuery. Databases with MySQL."
+      "description": "Web application development and manual QA testing for a company specializing in occupational risk management within the oil sector, including project analysis and coordination across departments. Backend in PHP with MySQL databases; frontend in HTML, CSS, JavaScript, and jQuery."
     },
     "jesuitesEducacio": {
       "role": "Full Stack Developer - PHP",
       "company": "Jesuïtes Educació",
       "years": "June 2015 - July 2016",
-      "description": "Development of web applications. Back End used: PHP. Front End used: HTML, CSS, JavaScript, jQuery, AJAX, JSON and Bootstrap. Databases with MySQL."
+      "description": "Development and maintenance of full-stack web applications for a network of educational institutions, involving requirements analysis and coordination with various departments to define and deliver projects. Backend developed in PHP with MySQL databases; frontend built using HTML, CSS, JavaScript, jQuery, AJAX, JSON, and Bootstrap."
     },
     "informaticaBellvitge": {
       "role": "Systems Technician",
       "company": "Informática Bellvitge",
       "years": "September 2012 - April 2013",
-      "description": "Installation of operating systems, formatting, repair, upgrading and assembly of computer equipment. Hardware replacement and resolution of administrative and technical issues."
+      "description": "Technical support, maintenance, and administration of equipment and servers for private clients, SMEs, and educational institutions. Hardware assembly, upgrades, cleaning, and replacement; installation and configuration of operating systems; and diagnosis and resolution of technical and software-related issues. Participation in the installation of local area networks (LANs) for businesses and schools, hardware component sales and consulting, as well as the creation and maintenance of websites."
     }
   },
   "aboutPage": {

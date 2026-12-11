@@ -102,49 +102,49 @@
       "role": "Full Stack Developer - PHP",
       "company": "RNA Ibérica",
       "years": "Octubre 2022 - Septiembre 2025",
-      "description": "Desarrollo de aplicaciones web. Back End utilizado: PHP, Laravel. Front End utilizado: Bootstrap, JavaScript, Vue 3. Bases de datos con MySQL. Control de versiones Git. Metodología SCRUM a través de ClickUp."
+      "description": "Migración y modernización de la aplicación interna de gestión para una aseguradora portuguesa, evolucionando un sistema legacy en PHP antiguo hacia un stack actual con mejoras y nuevas funcionalidades en coordinación directa con el CTO y directivos en Portugal. Participación integral desde el análisis funcional, diseño de bases de datos MySQL y creación de mockups de interfaz hasta la planificación y estimación de tiempos en ClickUp bajo SCRUM. Pruebas en ramas mediante enlaces con PHP Deployer, integración continua con pipelines de Bitbucket y despliegue en Amazon EC2. Stack técnico con PHP, Laravel, Vue 3, JavaScript, Bootstrap y Git."
     },
     "hoyvoy": {
       "role": "Full Stack Developer - PHP",
       "company": "Hoy - Voy",
       "years": "Agosto 2018 - Julio 2022",
-      "description": "Desarrollo de aplicaciones web. Back End utilizado: PHP, Laravel. Front End utilizado: Bootstrap, jQuery, JavaScript, VueJS. Bases de datos con MySQL. Control de versiones Git – Sourcetree, Tower. Metodología Kanban a través de TeamWork. En continuo contacto con los diferentes departamentos internos."
+      "description": "Desarrollo y evolución de aplicaciones web tanto orientadas a alumnos como de gestión interna para los distintos departamentos de la red de autoescuelas Hoy-Voy. Toma de requisitos y coordinación directa con áreas de negocio, análisis funcional y diseño de diagramas y modelos de bases de datos en MySQL. En el último año, participación en la reingeniería y modernización completa del ecosistema de aplicaciones, desacoplando frontend y backend e implementando Arquitectura Hexagonal, DDD, CQRS y microservicios. Stack técnico con PHP, Laravel, Vue.js, JavaScript, jQuery y Bootstrap, control de versiones con Git y flujo Kanban en TeamWork."
     },
     "bbva": {
       "role": "Front End Developer",
       "company": "BBVA IT España",
       "years": "Abril 2018 - Agosto 2018",
-      "description": "Desarrollo del Front End de las aplicaciones. Front End utilizado: JavaScript y jQuery. Metodología Kanban a través de JIRA. Control de versiones Git – Sourcetree. Despliegue del código a través de Dimensions y Jenkins."
+      "description": "Desarrollo y adaptación frontend de aplicaciones web corporativas para garantizar su compatibilidad cross-browser en distintos navegadores, en coordinación continua con el equipo de Madrid. Desarrollo en JavaScript y jQuery, control de versiones con Git, gestión de tareas bajo metodología Kanban en JIRA y despliegue de código mediante Jenkins y Dimensions."
     },
     "mitsubishi": {
       "role": "Full Stack Developer - PHP & Software QA",
       "company": "Mitsubishi Electric España",
       "years": "Octubre 2017 - Abril 2018",
-      "description": "Desarrollo de aplicaciones web, QA aplicaciones web y escritorio. Back End utilizado: PHP. Front End utilizado: HTML, CSS y jQuery. Bases de datos con MySQL. Reportes con Redmine. Metodología Kanban con Redmine y Team Foundation Server."
+      "description": "Desarrollo de aplicaciones web para el área fotográfica y aseguramiento de calidad (QA) en aplicaciones web y de escritorio —incluyendo software externalizado— con reporte de incidencias en Redmine y coordinación con departamentos en Japón. Backend en PHP con bases de datos MySQL, frontend con HTML, CSS y jQuery, y gestión de flujo de trabajo bajo metodología Kanban con Redmine y Team Foundation Server."
     },
     "csm": {
       "role": "Administrador de Sistemas",
       "company": "CS&M",
       "years": "Sep. 2016 - Abril 2017",
-      "description": "Helpdesk, solución de errores administrativos y técnicos. Instalación de sistemas operativos, formateo, reparación, ampliación y montaje de equipos informáticos."
+      "description": "Administración de sistemas, soporte helpdesk y mantenimiento de infraestructura IT para el sector farmacéutico. Gestión, limpieza y configuración de servidores y equipos de farmacia, despliegue e instalación de redes locales, montaje y ampliación de hardware, instalación de sistemas operativos y resolución de incidencias técnicas y administrativas."
     },
     "globalHoldings": {
       "role": "Full Stack Developer & Software QA",
       "company": "Global Holdings",
       "years": "Julio 2016 - Sep. 2016",
-      "description": "Desarrollo de aplicaciones web y QA manual. Back End utilizado: PHP. Front End utilizado: HTML, CSS, JavaScript y jQuery. Bases de datos con MySQL."
+      "description": "Desarrollo de aplicaciones web y realización de pruebas QA manual para una empresa del sector de riesgos laborales en entornos petroleros, participando en el análisis de proyectos y la comunicación con distintos departamentos. Backend en PHP con bases de datos MySQL, y frontend con HTML, CSS, JavaScript y jQuery."
     },
     "jesuitesEducacio": {
       "role": "Full Stack Developer - PHP",
       "company": "Jesuïtes Educació",
       "years": "Junio 2015 - Julio 2016",
-      "description": "Desarrollo de aplicaciones web. Back End utilizado: PHP. Front End utilizado: HTML, CSS, JavaScript, jQuery, AJAX, JSON y Bootstrap. Bases de datos con MySQL."
+      "description": "Desarrollo y mantenimiento de aplicaciones web full stack para una red de centros educativos, participando en el análisis de requisitos y la coordinación con distintos departamentos para definir y entregar proyectos. Backend en PHP con bases de datos MySQL, y frontend con HTML, CSS, JavaScript, jQuery, AJAX, JSON y Bootstrap."
     },
     "informaticaBellvitge": {
       "role": "Técnico de Sistemas",
       "company": "Informática Bellvitge",
       "years": "Septiembre 2012 - Abril 2013",
-      "description": "Instalación de sistemas operativos, formateo, reparación, ampliación y montaje de equipos informáticos. Substitución de hardware y solución de errores administrativos y técnicos."
+      "description": "Soporte técnico, mantenimiento y administración de equipos y servidores para clientes particulares, pymes y centros educativos. Montaje, ampliación, limpieza y sustitución de hardware, instalación y configuración de sistemas operativos. Diagnóstico y resolución de incidencias técnicas y de software. Participación en instalación de redes locales (LAN) en empresas y centros educativos. Venta, asesoramiento de componentes y creación/mantenimiento de páginas web."
     }
   },
   "aboutPage": {
