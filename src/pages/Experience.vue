@@ -480,7 +480,7 @@ const experiences = [
 </script>
 
 <style scoped>
-.experience-page { padding-bottom: 3rem; }
+.experience-page { display: grid; gap: 2rem; padding-bottom: 3rem; }
 
 .page-heading {
   position: relative;
@@ -488,8 +488,7 @@ const experiences = [
   align-items: end;
   justify-content: space-between;
   gap: 1rem;
-  margin-bottom: 2rem;
-  padding-bottom: 1rem;
+  padding: 1.15rem 0 1rem;
   border-bottom: 1px solid var(--ide-line);
 }
 
